@@ -17,11 +17,12 @@ public class HolaMundo {
         // TODO code application logic here
         //mi primer proyecto
         
-   Estudiante a1= new Estudiante();
+         Estudiante a1= new Estudiante();
         a1.nombre="Melanie";
         a1.apellido="Zavala";
         a1.cedula=11111;
-        
+        a1.setCarrera("Desarrollo de Software");
+
         a1.imprimir();
         
          Estudiante a2= new Estudiante();
