@@ -12,6 +12,8 @@ public class Estudiante {
     String nombre;
     String apellido;
     int cedula;
+    String carrera;
+    
 //este es un gettere de nombre
     public String getNombre() {
         return nombre;
@@ -43,6 +45,14 @@ public class Estudiante {
         this.cedula = cedula;
     }
     
+    public String getCarrera() {
+        return carrera;
+}
+
+    public void setCarrera(String carrera) {
+        this.carrera = carrera;
+}
+    
     Estudiante(){
     
     }
@@ -58,8 +68,12 @@ public class Estudiante {
     }
     
     public void imprimir(){
-        System.out.println("El nombre:"+nombre+ " su apellido:"+apellido+" su cedula:"+cedula);
+    System.out.println("El nombre:"+nombre+
+            " su apellido:"+apellido+
+            " su cedula:"+cedula+
+            " su carrera:"+carrera);
     }
+    
     public void imprimirCedula(){
         System.out.println("la cedula del estudiante es:"+cedula);
     }
